@@ -1,0 +1,301 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1">&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1">&lt;meta name="viewport" content="width=device-width,initial-scale=1" /&gt;</p>
+<p class="p1">&lt;title&gt;The Execution Discipline Method™ – Leadership Style Quiz&lt;/title&gt;</p>
+<p class="p1">&lt;meta name="description" content="Discover your execution leadership archetype: Visionary, Operator, Architect, or Steward." /&gt;</p>
+<p class="p1">&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>:root{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--brand:#0B3D91;<span class="Apple-converted-space">      </span>/* primary brand color */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--brand-2:#14213d;<span class="Apple-converted-space">    </span>/* deep accent */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--ink:#1b1f23;<span class="Apple-converted-space">        </span>/* body text */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--muted:#6b7280;<span class="Apple-converted-space">      </span>/* secondary text */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--bg:#f7f7fa; <span class="Apple-converted-space">        </span>/* page bg */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--card:#ffffff; <span class="Apple-converted-space">      </span>/* card bg */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--ok:#0a7d2f;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>--warn:#b45309;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>*{box-sizing:border-box}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>body{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>margin:0; font-family:system-ui, -apple-system, Segoe UI, Roboto, Inter, Arial, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:var(--ink); background:var(--bg); line-height:1.5;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.wrap{max-width:880px; margin:32px auto; padding:0 16px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>header{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:linear-gradient(140deg,var(--brand),var(--brand-2));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>color:#fff; border-radius:16px; padding:24px;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow:0 10px 24px rgba(0,0,0,.06);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>header h1{margin:0 0 6px; font-size:28px; letter-spacing:.2px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>header p{margin:0; opacity:.9}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.card{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:var(--card); border-radius:14px; padding:20px; margin:16px 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow:0 8px 18px rgba(0,0,0,.05); border:1px solid #ececf1;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.muted{color:var(--muted)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.row{display:flex; gap:16px; flex-wrap:wrap}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:14px 14px 8px; border:1px solid #e7e7ee; border-radius:12px; margin:10px 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.q h4{margin:0 0 10px; font-size:16px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.scale{display:flex; align-items:center; gap:12px; flex-wrap:wrap}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.scale label{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>display:flex; align-items:center; gap:8px; padding:8px 10px; border:1px solid #e5e7eb;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-radius:10px; cursor:pointer; user-select:none; background:#fff;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>input[type="radio"]{accent-color:var(--brand)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.pill{display:inline-block; padding:6px 10px; border-radius:999px; background:#eef2ff; color:#1f2a69; font-weight:600; font-size:12px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.progress{height:10px; background:#ececf1; border-radius:999px; overflow:hidden}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.bar{height:100%; width:0; background:linear-gradient(90deg,#2563eb,#0ea5e9)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>button{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>appearance:none; border:0; background:var(--brand); color:#fff;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>padding:12px 16px; border-radius:12px; font-weight:700; cursor:pointer;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>box-shadow:0 8px 18px rgba(11,61,145,.25);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>button.secondary{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>background:#fff; color:var(--brand); border:1px solid #d1d5db; box-shadow:none;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.grid{display:grid; grid-template-columns:1fr 1fr; gap:16px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>@media (max-width:720px){ .grid{grid-template-columns:1fr} }</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.result{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>border-left:4px solid var(--brand); padding-left:12px; margin:8px 0 0;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.tag{display:inline-block; padding:6px 8px; border-radius:8px; background:#f0fdf4; color:var(--ok); font-weight:600; font-size:12px}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.warn{background:#fff7ed; color:var(--warn)}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>.footer-note{font-size:12px; color:var(--muted); margin-top:8px}</p>
+<p class="p1">&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1">&lt;div class="wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;The Execution Discipline Method™&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Leadership Style Quiz — discover your execution archetype and get a tailored next step.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="row" style="align-items:center; justify-content:space-between"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;&lt;span class="pill" id="progress-label"&gt;Progress: 0%&lt;/span&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="flex:1; min-width:220px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="progress"&gt;&lt;div class="bar" id="bar"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- INSTRUCTIONS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;strong&gt;Instructions&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="muted"&gt;Rate each statement from 1 to 5. 1 = Strongly Disagree, 5 = Strongly Agree.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- QUESTIONS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;form id="quiz"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Clarity --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;&lt;h3&gt;Clarity&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;1. Every initiative I touch has a single accountable owner.&lt;/h4&gt;&lt;div class="scale" data-q="c1"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;2. Success criteria are defined before work starts.&lt;/h4&gt;&lt;div class="scale" data-q="c2"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;3. I prefer structure and role clarity over flexibility.&lt;/h4&gt;&lt;div class="scale" data-q="c3"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;4. My team rarely has to guess what I expect.&lt;/h4&gt;&lt;div class="scale" data-q="c4"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Prioritization --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;&lt;h3&gt;Prioritization&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;5. I quickly pause low-value projects to protect focus.&lt;/h4&gt;&lt;div class="scale" data-q="p1"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;6. I routinely test work against strategy alignment.&lt;/h4&gt;&lt;div class="scale" data-q="p2"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;7. I would rather do fewer things well than many halfway.&lt;/h4&gt;&lt;div class="scale" data-q="p3"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;8. I actively shield my team from distractions and scope creep.&lt;/h4&gt;&lt;div class="scale" data-q="p4"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Execution Systems --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;&lt;h3&gt;Execution Systems&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;9. I run on clear rhythms and cadences.&lt;/h4&gt;&lt;div class="scale" data-q="e1"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;10. I keep dashboards or trackers to monitor execution.&lt;/h4&gt;&lt;div class="scale" data-q="e2"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;11. Major decisions are documented for visibility.&lt;/h4&gt;&lt;div class="scale" data-q="e3"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;12. Meetings I lead produce clear outputs.&lt;/h4&gt;&lt;div class="scale" data-q="e4"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;!-- Accountability &amp; Trust --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="card"&gt;&lt;h3&gt;Accountability &amp; Trust&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;13. I publicly recognize reliable follow-through.&lt;/h4&gt;&lt;div class="scale" data-q="t1"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;14. I escalate risks quickly rather than let them linger.&lt;/h4&gt;&lt;div class="scale" data-q="t2"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;15. Commitments are visible to others, not private.&lt;/h4&gt;&lt;div class="scale" data-q="t3"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="q"&gt;&lt;h4&gt;16. I ask for and act on feedback from my team.&lt;/h4&gt;&lt;div class="scale" data-q="t4"&gt;&lt;/div&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button type="button" id="submit"&gt;See my results&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button type="reset" class="secondary" id="resetBtn"&gt;Reset&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/form&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- RESULTS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="card" id="results" style="display:none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h3&gt;Your Results&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p id="summary"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="result" id="archetype"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="footer-note" id="recommendation"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="grid" style="margin-top:12px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button type="button" id="copyBtn" class="secondary"&gt;Copy results&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button type="button" id="pdfBtn"&gt;Print / Save PDF&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div style="margin-top:12px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;a id="cta" href="https://calendly.com/" target="_blank" style="text-decoration:none"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button type="button"&gt;Book a workshop or coaching session&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;strong&gt;Privacy&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p class="muted"&gt;All scoring runs locally in your browser. No data is sent to a server.&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;footer class="muted" style="text-align:center; margin:24px 0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>© &lt;span id="yr"&gt;&lt;/span&gt; The Execution Discipline Method™ — Systems for Scale</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/footer&gt;</p>
+<p class="p1">&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1">&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const questions = [</p>
+<p class="p1"><span class="Apple-converted-space">    </span>'c1','c2','c3','c4',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>'p1','p2','p3','p4',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>'e1','e2','e3','e4',</p>
+<p class="p1"><span class="Apple-converted-space">    </span>'t1','t2','t3','t4'</p>
+<p class="p1"><span class="Apple-converted-space">  </span>];</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const groups = {</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Clarity:['c1','c2','c3','c4'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Prioritization:['p1','p2','p3','p4'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>'Execution Systems':['e1','e2','e3','e4'],</p>
+<p class="p1"><span class="Apple-converted-space">    </span>'Accountability &amp; Trust':['t1','t2','t3','t4']</p>
+<p class="p1"><span class="Apple-converted-space">  </span>};</p>
+<p class="p1"><span class="Apple-converted-space">  </span>const labels = ['1','2','3','4','5'];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>// render radios</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.querySelectorAll('.scale').forEach(sc=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const key = sc.dataset.q;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>labels.forEach(v=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const id = key+'_'+v;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const lab = document.createElement('label');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>lab.innerHTML = `&lt;input type="radio" name="${key}" value="${v}" /&gt; ${v}`;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>lab.htmlFor = id;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>sc.appendChild(lab);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const updateProgress=()=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const answered = questions.filter(q=&gt;document.querySelector(`input[name="${q}"]:checked`)).length;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const pct = Math.round((answered/questions.length)*100);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('bar').style.width = pct+'%';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('progress-label').textContent = 'Progress: '+pct+'%';</p>
+<p class="p1"><span class="Apple-converted-space">  </span>};</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.addEventListener('change', e=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(e.target.matches('input[type="radio"]')) updateProgress();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const sum = keys =&gt; keys.reduce((acc,k)=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const el = document.querySelector(`input[name="${k}"]:checked`);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>return acc + (el ? Number(el.value) : 0);</p>
+<p class="p1"><span class="Apple-converted-space">  </span>},0);</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>const archetypeText = (topKey)=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>switch(topKey){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>case 'Clarity': return {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>name:'The Visionary',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>desc:'You set direction and define success. Best next lever: make clarity visible with Role Clarity Cards and a Decision Log.'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p1"><span class="Apple-converted-space">      </span>case 'Prioritization': return {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>name:'The Operator',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>desc:'You protect focus and sequence work. Best next lever: align the org with a clear Operating Rhythm.'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p1"><span class="Apple-converted-space">      </span>case 'Execution Systems': return {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>name:'The Architect',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>desc:'You thrive on cadence and dashboards. Best next lever: balance systems with Trust Signals and recognition.'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p1"><span class="Apple-converted-space">      </span>case 'Accountability &amp; Trust': return {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>name:'The Steward',</p>
+<p class="p1"><span class="Apple-converted-space">        </span>desc:'You build ownership and culture. Best next lever: enforce Action Registers and escalation lanes.'</p>
+<p class="p1"><span class="Apple-converted-space">      </span>};</p>
+<p class="p1"><span class="Apple-converted-space">      </span>default: return {name:'Hybrid', desc:'You show strengths across styles. Use the method to round out any low pillar.'};</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>};</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('submit').addEventListener('click', ()=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ensure all answered</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const missing = questions.filter(q=&gt;!document.querySelector(`input[name="${q}"]:checked`));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(missing.length){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>alert('Please answer all questions before viewing results.');</p>
+<p class="p1"><span class="Apple-converted-space">      </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// pillar scores</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const pillarScores = {};</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Object.keys(groups).forEach(k=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pillarScores[k] = sum(groups[k]);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// determine top pillar(s)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const entries = Object.entries(pillarScores);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>entries.sort((a,b)=&gt;b[1]-a[1]);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const top = entries[0]; const second = entries[1];</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const topKey = (second &amp;&amp; second[1]===top[1]) ? 'Hybrid' : top[0];</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// compile summary</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const total = entries.reduce((a,[,v])=&gt;a+v,0); // max 80</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const pct = Math.round((total/80)*100);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const summary = `Total score: ${total}/80 (${pct}%). Pillar breakdown → ` +</p>
+<p class="p1"><span class="Apple-converted-space">      </span>entries.map(([k,v])=&gt;`${k}: ${v}/20`).join(' | ');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// archetype block</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const arc = archetypeText(topKey);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const archEl = document.getElementById('archetype');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>archEl.innerHTML = `&lt;p&gt;&lt;strong&gt;Archetype:&lt;/strong&gt; ${arc.name}&lt;/p&gt;&lt;p&gt;${arc.desc}&lt;/p&gt;`;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// recommendation</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let rec = '';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if(pct &lt; 55) rec = 'Recommendation: Start with a 2-Day Intensive to install the operating system quickly.';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>else if(pct &lt; 70) rec = 'Recommendation: Run a Full-Day Workshop or a 4-Week Sprint to build rhythm and accountability.';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>else rec = 'Recommendation: Half-Day Workshop + Follow-On Coaching to sustain discipline and trust signals.';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('recommendation').textContent = rec;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('summary').textContent = summary;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('results').style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>window.scrollTo({top:document.getElementById('results').offsetTop-12, behavior:'smooth'});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('resetBtn').addEventListener('click', ()=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.getElementById('results').style.display='none';</p>
+<p class="p1"><span class="Apple-converted-space">    </span>updateProgress();</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('copyBtn').addEventListener('click', async ()=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const txt = document.getElementById('summary').textContent + '\n' +</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('archetype').innerText + '\n' +</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('recommendation').innerText;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>try{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>await navigator.clipboard.writeText(txt);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>alert('Results copied to clipboard.');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}catch(e){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>alert('Copy failed. Select the text and copy manually.');</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('pdfBtn').addEventListener('click', ()=&gt;{ window.print(); });</p>
+<p class="p1"><span class="Apple-converted-space">  </span>document.getElementById('yr').textContent = new Date().getFullYear();</p>
+<p class="p1">&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
